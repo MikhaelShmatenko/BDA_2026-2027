@@ -1,0 +1,282 @@
+[
+  {
+    "id": "AR01",
+    "name": "Voltaje Norte",
+    "genre": "Rock",
+    "country": "España",
+    "formedYear": 2001,
+    "active": true
+  },
+  {
+    "id": "AR02",
+    "name": "Luna Roja",
+    "genre": "Pop",
+    "country": "Portugal",
+    "formedYear": 2004,
+    "active": true
+  },
+  {
+    "id": "AR03",
+    "name": "Atlas Eléctrico",
+    "genre": "Electrónica",
+    "country": "Francia",
+    "formedYear": 2007,
+    "active": true
+  },
+  {
+    "id": "AR04",
+    "name": "Marea Clara",
+    "genre": "Indie",
+    "country": "Italia",
+    "formedYear": 2010,
+    "active": true
+  },
+  {
+    "id": "AR05",
+    "name": "Neón Azul",
+    "genre": "Jazz",
+    "country": "Reino Unido",
+    "formedYear": 2013,
+    "active": true
+  },
+  {
+    "id": "AR06",
+    "name": "Los Náufragos",
+    "genre": "Hip hop",
+    "country": "España",
+    "formedYear": 2016,
+    "active": true
+  },
+  {
+    "id": "AR07",
+    "name": "Círculo Polar",
+    "genre": "Folk",
+    "country": "Portugal",
+    "formedYear": 2019,
+    "active": true
+  },
+  {
+    "id": "AR08",
+    "name": "Ritmo Solar",
+    "genre": "Rock",
+    "country": "Francia",
+    "formedYear": 2022,
+    "active": true
+  },
+  {
+    "id": "AR09",
+    "name": "La Última Fila",
+    "genre": "Pop",
+    "country": "Italia",
+    "formedYear": 2000,
+    "active": true
+  },
+  {
+    "id": "AR10",
+    "name": "Bosque Sonoro",
+    "genre": "Electrónica",
+    "country": "Reino Unido",
+    "formedYear": 2003,
+    "active": true
+  },
+  {
+    "id": "AR11",
+    "name": "Delta Gris",
+    "genre": "Indie",
+    "country": "España",
+    "formedYear": 2006,
+    "active": true
+  },
+  {
+    "id": "AR12",
+    "name": "Aurora Club",
+    "genre": "Jazz",
+    "country": "Portugal",
+    "formedYear": 2009,
+    "active": true
+  },
+  {
+    "id": "AR13",
+    "name": "Satélite 7",
+    "genre": "Hip hop",
+    "country": "Francia",
+    "formedYear": 2012,
+    "active": true
+  },
+  {
+    "id": "AR14",
+    "name": "Prisma",
+    "genre": "Folk",
+    "country": "Italia",
+    "formedYear": 2015,
+    "active": false
+  },
+  {
+    "id": "AR15",
+    "name": "Mar Abierto",
+    "genre": "Rock",
+    "country": "Reino Unido",
+    "formedYear": 2018,
+    "active": true
+  },
+  {
+    "id": "AR16",
+    "name": "Código Sur",
+    "genre": "Pop",
+    "country": "España",
+    "formedYear": 2021,
+    "active": true
+  },
+  {
+    "id": "AR17",
+    "name": "Nébula",
+    "genre": "Electrónica",
+    "country": "Portugal",
+    "formedYear": 1999,
+    "active": true
+  },
+  {
+    "id": "AR18",
+    "name": "Fuego Lento",
+    "genre": "Indie",
+    "country": "Francia",
+    "formedYear": 2002,
+    "active": true
+  },
+  {
+    "id": "AR19",
+    "name": "Las Coordenadas",
+    "genre": "Jazz",
+    "country": "Italia",
+    "formedYear": 2005,
+    "active": true
+  },
+  {
+    "id": "AR20",
+    "name": "Pulso",
+    "genre": "Hip hop",
+    "country": "Reino Unido",
+    "formedYear": 2008,
+    "active": true
+  },
+  {
+    "id": "AR21",
+    "name": "Vértigo",
+    "genre": "Folk",
+    "country": "España",
+    "formedYear": 2011,
+    "active": true
+  },
+  {
+    "id": "AR22",
+    "name": "Banda Cero",
+    "genre": "Rock",
+    "country": "Portugal",
+    "formedYear": 2014,
+    "active": true
+  },
+  {
+    "id": "AR23",
+    "name": "Costa Norte",
+    "genre": "Pop",
+    "country": "Francia",
+    "formedYear": 2017,
+    "active": true
+  },
+  {
+    "id": "AR24",
+    "name": "Días Raros",
+    "genre": "Electrónica",
+    "country": "Italia",
+    "formedYear": 2020,
+    "active": true
+  },
+  {
+    "id": "AR25",
+    "name": "El Patio",
+    "genre": "Indie",
+    "country": "Reino Unido",
+    "formedYear": 1998,
+    "active": true
+  },
+  {
+    "id": "AR26",
+    "name": "Materia Oscura",
+    "genre": "Jazz",
+    "country": "España",
+    "formedYear": 2001,
+    "active": true
+  },
+  {
+    "id": "AR27",
+    "name": "Ruta 66",
+    "genre": "Hip hop",
+    "country": "Portugal",
+    "formedYear": 2004,
+    "active": true
+  },
+  {
+    "id": "AR28",
+    "name": "Nómadas",
+    "genre": "Folk",
+    "country": "Francia",
+    "formedYear": 2007,
+    "active": true
+  },
+  {
+    "id": "AR29",
+    "name": "Cobalto",
+    "genre": "Rock",
+    "country": "Italia",
+    "formedYear": 2010,
+    "active": false
+  },
+  {
+    "id": "AR30",
+    "name": "Punto de Fuga",
+    "genre": "Pop",
+    "country": "Reino Unido",
+    "formedYear": 2013,
+    "active": true
+  },
+  {
+    "id": "AR31",
+    "name": "Lisboa Beat",
+    "genre": "Electrónica",
+    "country": "España",
+    "formedYear": 2016,
+    "active": true
+  },
+  {
+    "id": "AR32",
+    "name": "Toulouse Trio",
+    "genre": "Indie",
+    "country": "Portugal",
+    "formedYear": 2019,
+    "active": true
+  },
+  {
+    "id": "AR33",
+    "name": "Bordeaux Blue",
+    "genre": "Jazz",
+    "country": "Francia",
+    "formedYear": 2022,
+    "active": true
+  },
+  {
+    "id": "AR34",
+    "name": "Porto Sound",
+    "genre": "Hip hop",
+    "country": "Italia",
+    "formedYear": 2000,
+    "active": true
+  },
+  {
+    "id": "AR35",
+    "name": "Roma Echo",
+    "genre": "Folk",
+    "country": "Reino Unido",
+    "formedYear": 2003,
+    "active": true
+  }
+]
